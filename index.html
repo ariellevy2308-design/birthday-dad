@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>יום הולדת שמח אבא ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&family=Rubik:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- רקע אנימציה -->
+  <canvas id="confetti"></canvas>
+  <div class="balloons" id="balloons"></div>
+
+  <!-- כפתור פתיחה -->
+  <div id="intro" class="intro">
+    <div class="intro-inner">
+      <div class="cake">🎂</div>
+      <h2 class="intro-title">יש לנו הפתעה בשבילך...</h2>
+      <button id="startBtn" class="start-btn">פתח את ההפתעה 🎉</button>
+    </div>
+  </div>
+
+  <!-- תוכן ראשי -->
+  <main id="main" class="main hidden">
+
+    <section class="hero">
+      <div class="sparkle-wrap">
+        <h1 class="title">
+          <span>יום</span> <span>הולדת</span> <span>שמח</span>
+        </h1>
+        <h1 class="title name">אבא ❤️</h1>
+      </div>
+      <p class="subtitle" id="age">חוגגים 42 שנים מדהימות 🎂 עוד שנה של אושר, בריאות והמון אהבה</p>
+      <div class="scroll-hint">גלול למטה ⬇️</div>
+    </section>
+
+    <!-- המשחק: צור את האיג'נט -->
+    <section class="card agent-section">
+      <h2 class="section-title">🤖 צור את האיג'נט</h2>
+      <p class="agent-intro" id="agentIntro">
+        בנה איג'נט חכם בעזרת <b>קוד פייתון</b> אמיתי! 🐍🤖<br/>
+        השלם 4 שלבי קוד בקונסולה — משתנה, מספר, רשימה ו-print.<br/>
+        נתקעת? יש כפתור "רמז 💡". כשהאיג'נט יתעורר — יש לו משימה אחת בשבילך... ✨
+      </p>
+      <div class="agent-stage" id="agentStage"></div>
+      <button id="agentStartBtn" class="confetti-btn">בוא נבנה איג'נט! 🤖</button>
+    </section>
+
+    <!-- אזור הברכות (נחשף רק אחרי האיג'נט) -->
+    <section class="card greetings-area hidden" id="greetings">
+      <h2 class="section-title">🎁 אזור הברכות</h2>
+      <!-- הברכה תיכתב באפקט הקלדה ע"י agent.js -->
+      <div class="greeting" id="greeting"></div>
+
+      <div class="gallery" id="gallery">
+        <div class="gallery-empty" id="galleryEmpty">
+          <div class="empty-icon">🖼️</div>
+          <p>כאן יופיעו התמונות.</p>
+        </div>
+      </div>
+
+      <!-- עוגה עם נרות לכיבוי -->
+      <div class="cake-finale" id="cakeFinale">
+        <h3 class="cake-title">🎂 כבה את הנרות ותביע משאלה</h3>
+        <div class="cake-big" id="cakeBig">
+          <div class="candles" id="candles"></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"></div>
+        </div>
+        <p class="cake-hint">לחץ על כל נר כדי לכבות אותו 💨 · או נשוף למיקרופון</p>
+        <button id="micBtn" class="confetti-btn">נשוף למיקרופון 🎤</button>
+        <p class="wish-msg hidden" id="wishMsg">המשאלה נשלחה! שכל מה שתאחל יתגשם ✨🎉</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>נעשה באהבה ❤️ במיוחד בשבילך</p>
+    </footer>
+  </main>
+
+  <!-- מוזיקה (אופציונלי) -->
+  <audio id="bgm" loop>
+    <!-- אפשר להוסיף קובץ מוזיקה: <source src="images/song.mp3" type="audio/mpeg" /> -->
+  </audio>
+  <button id="musicBtn" class="music-btn hidden" title="מוזיקה">🎵</button>
+
+  <script src="music.js"></script>
+  <script src="script.js"></script>
+  <script src="agent.js"></script>
+  <script src="candles.js"></script>
+</body>
+</html>
